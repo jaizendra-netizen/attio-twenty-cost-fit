@@ -1,0 +1,3 @@
+#!/bin/sh
+dir=$(cd "$(dirname "$0")/.." && pwd)
+exec elixir -r "$dir/lib/attio_twenty_cost_fit.ex" -e 'AttioTwentyCostFit.main(System.argv())' -- "$@"
