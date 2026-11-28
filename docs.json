@@ -1,0 +1,10 @@
+{
+  "name": "attio-twenty-cost-fit",
+  "description": "Elixir CLI: cheapest Attio plan beside Twenty (cloud or self-hosted) for your seats, records and custom objects, plus API load time, from the published rules on the OneGTMLab comparison page.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
